@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ##  Packer plugin
 https://developer.hashicorp.com/packer/integrations/hashicorp/amazon
 
@@ -40,3 +41,6 @@ aws ec2 describe-images \
 ├── variables.pkr.hcl
 ├── variables.pkrvars.hcl
 └── README.md
+=======
+# packer-demo
+>>>>>>> origin/main
