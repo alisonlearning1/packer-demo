@@ -14,7 +14,7 @@ source "amazon-ebs" "ubuntu-image" {
         // name = "ubuntu/images/*ubuntu-bionic-18.04-amd64-server-*"
         root-device-type = "ebs"
       }
-      owners = ["099720109477"]
+      owners = ["099720109477"] #ap-southeast-1
       most_recent = true
   }
   communicator = "ssh"

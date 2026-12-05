@@ -1,7 +1,7 @@
 variable "owner" {
   type        = string
   description = "Owner tag to which the artifacts belong"
-  default     = "sai"
+  default     = "ksy"
 }
 
 variable "aws_region" {
